@@ -1,0 +1,21 @@
+#include <stdio.h>
+ 
+int main() {
+    int numeros[8];
+    int i, soma = 0;
+ 
+    // Leia os valores
+    for(i = 0; i < 8; i++) {
+        printf("Digite um numero: ");
+        scanf("%d", &numeros[i]);
+    }
+ 
+    // Calcule a soma
+    for(i = 0; i < 8; i++) {
+        soma += numeros[i];
+    }
+ 
+    printf("Soma = %d\n", soma);
+ 
+    return 0;
+}
